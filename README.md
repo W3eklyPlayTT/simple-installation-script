@@ -1,0 +1,2 @@
+# simple-installation-script
+unofficial
